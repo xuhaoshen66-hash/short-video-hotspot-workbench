@@ -208290,8 +208290,8 @@
       "key": "国务院关于修改住房公积金管理条例的决定",
       "title": "国务院关于修改《住房公积金管理条例》的决定",
       "firstSeenAt": "2026-08-18 17:21",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 276,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 277,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -265199,8 +265199,8 @@
       "key": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "firstSeenAt": "2026-09-10 21:12",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 201,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 202,
       "lastScore": 54250000,
       "platforms": [
         "中国政府网"
@@ -284448,8 +284448,8 @@
       "key": "国务院办公厅转发文化和旅游部等部门关于促进房车消费的若干措施的通知",
       "title": "国务院办公厅转发文化和旅游部等部门《关于促进房车消费的若干措施》的通知",
       "firstSeenAt": "2026-09-18 21:15",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 161,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 162,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -309248,8 +309248,8 @@
       "key": "国务院关于医疗康复护理扩容提升工程实施方案的批复",
       "title": "国务院关于《医疗康复护理扩容提升工程实施方案》的批复",
       "firstSeenAt": "2026-09-29 23:13",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 145,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 146,
       "lastScore": 45150000,
       "platforms": [
         "中国政府网"
@@ -310848,8 +310848,8 @@
       "key": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "title": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "firstSeenAt": "2026-09-30 23:27",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 143,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 144,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -387481,8 +387481,8 @@
       "key": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "firstSeenAt": "2026-11-10 03:19",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 47,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 48,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -427099,14 +427099,15 @@
       "key": "九阳股份否认收购腾讯阿里",
       "title": "九阳股份否认收购腾讯阿里",
       "firstSeenAt": "2026-12-04 20:03",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 1,
-      "lastScore": 7874270,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 2,
+      "lastScore": 4057826,
       "platforms": [
         "百度",
-        "微博"
+        "微博",
+        "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "a股遭遇黑色星期五": {
       "key": "a股遭遇黑色星期五",
@@ -427352,13 +427353,13 @@
       "key": "于东来称并不喜欢做胖东来",
       "title": "于东来称并不喜欢做胖东来",
       "firstSeenAt": "2026-12-04 20:03",
-      "lastSeenAt": "2026-12-04 20:03",
-      "seenCount": 1,
-      "lastScore": 5685737,
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 2,
+      "lastScore": 2461195,
       "platforms": [
         "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "87版红楼梦遭低俗改编": {
       "key": "87版红楼梦遭低俗改编",
@@ -427803,12 +427804,879 @@
         "今日头条"
       ],
       "lifecycle": "新增"
+    },
+    "美银市场正闪现2008金融危机前信号": {
+      "key": "美银市场正闪现2008金融危机前信号",
+      "title": "美银：市场正闪现2008金融危机前信号",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 12190383,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "沈海高速起火货车司机已被控制": {
+      "key": "沈海高速起火货车司机已被控制",
+      "title": "沈海高速起火货车司机已被控制",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 21634698,
+      "platforms": [
+        "百度",
+        "今日头条",
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "童年记忆的ad钙奶为何留不住消费者": {
+      "key": "童年记忆的ad钙奶为何留不住消费者",
+      "title": "童年记忆的AD钙奶为何留不住消费者",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 135422,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "男子自测hiv阳性隐瞒7年母亲崩溃": {
+      "key": "男子自测hiv阳性隐瞒7年母亲崩溃",
+      "title": "男子自测HIV阳性隐瞒7年 母亲崩溃",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6763711,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "c罗988球": {
+      "key": "c罗988球",
+      "title": "C罗988球",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 16455296,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "别让毛孩子的便利啃噬真孩子的权益": {
+      "key": "别让毛孩子的便利啃噬真孩子的权益",
+      "title": "别让毛孩子的便利啃噬真孩子的权益",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 7712992,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "三次试管不成功不等于生育能力归零": {
+      "key": "三次试管不成功不等于生育能力归零",
+      "title": "三次试管不成功不等于生育能力归零",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 819260,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "前业务员称自买保险不知88岁才不亏": {
+      "key": "前业务员称自买保险不知88岁才不亏",
+      "title": "前业务员称自买保险不知88岁才不亏",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 496906,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "加油加满和加200有什么区别": {
+      "key": "加油加满和加200有什么区别",
+      "title": "加油加满和加200有什么区别",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 11030314,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "维密的生意在中国有了起色": {
+      "key": "维密的生意在中国有了起色",
+      "title": "维密的生意在中国有了起色",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 4083907,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "隧道26死事故死者多为大巴车人员": {
+      "key": "隧道26死事故死者多为大巴车人员",
+      "title": "隧道26死事故死者多为大巴车人员",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 9980641,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "疾风劲草有何看点": {
+      "key": "疾风劲草有何看点",
+      "title": "《疾风劲草》有何看点",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 9030858,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "退伍一级军士长和军校女儿交班": {
+      "key": "退伍一级军士长和军校女儿交班",
+      "title": "退伍一级军士长和军校女儿“交班”",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 7365649,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "珠海航展现最萌座驾": {
+      "key": "珠海航展现最萌座驾",
+      "title": "珠海航展现最萌座驾",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 8171458,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "隧道起火该如何逃生": {
+      "key": "隧道起火该如何逃生",
+      "title": "隧道起火该如何逃生",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 7808520,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "全球首艘刷新纪录多领域获新突破": {
+      "key": "全球首艘刷新纪录多领域获新突破",
+      "title": "全球首艘、刷新纪录！多领域获新突破",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 7615933,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "歼35a当着全场记者的镜头隐身消失": {
+      "key": "歼35a当着全场记者的镜头隐身消失",
+      "title": "歼-35A当着全场记者的镜头隐身消失",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 7138467,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国大模型揪出数十个新加密标准漏洞": {
+      "key": "中国大模型揪出数十个新加密标准漏洞",
+      "title": "中国大模型揪出数十个新加密标准漏洞",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1105886,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "日常接触购物小票会致癌谣言": {
+      "key": "日常接触购物小票会致癌谣言",
+      "title": "日常接触购物小票会致癌？谣言",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6850291,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "南昌某地起火致3名消防员牺牲假": {
+      "key": "南昌某地起火致3名消防员牺牲假",
+      "title": "南昌某地起火致3名消防员牺牲？假",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6690224,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "咱家战机根本看不够美图来了": {
+      "key": "咱家战机根本看不够美图来了",
+      "title": "咱家战机根本看不够！美图来了",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6660995,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "183舰正式亮相中国航展": {
+      "key": "183舰正式亮相中国航展",
+      "title": "183舰正式亮相中国航展",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6476148,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "福建宁德福鼎隧道火情已扑灭": {
+      "key": "福建宁德福鼎隧道火情已扑灭",
+      "title": "福建宁德福鼎隧道火情已扑灭",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6377232,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "多名中国公民在马拉维被捕": {
+      "key": "多名中国公民在马拉维被捕",
+      "title": "多名中国公民在马拉维被捕",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6192253,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "又一批沉睡17年的比特币地址被激活": {
+      "key": "又一批沉睡17年的比特币地址被激活",
+      "title": "又一批沉睡17年的比特币地址被激活",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 6053565,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "吴彦祖自曝患冒充者综合征": {
+      "key": "吴彦祖自曝患冒充者综合征",
+      "title": "吴彦祖自曝患冒充者综合征",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5890972,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "蔡天凤案凶器曝光包含一把大铁锤": {
+      "key": "蔡天凤案凶器曝光包含一把大铁锤",
+      "title": "蔡天凤案凶器曝光：包含一把大铁锤",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5792561,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "新一代科幻战机金乌首次亮相": {
+      "key": "新一代科幻战机金乌首次亮相",
+      "title": "新一代科幻战机“金乌”首次亮相",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5695261,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "肖战被曝追星孙燕姿约21年": {
+      "key": "肖战被曝追星孙燕姿约21年",
+      "title": "肖战被曝追星孙燕姿约21年",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5477492,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "自动瞄准击发中国新枪堪比外挂": {
+      "key": "自动瞄准击发中国新枪堪比外挂",
+      "title": "自动瞄准击发！中国新枪堪比“外挂”",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5423250,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "福建隧道车辆着火事故画面曝光": {
+      "key": "福建隧道车辆着火事故画面曝光",
+      "title": "福建隧道车辆着火事故画面曝光",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5330277,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "霍启山娜然婚礼邀请函正式公开": {
+      "key": "霍启山娜然婚礼邀请函正式公开",
+      "title": "霍启山娜然婚礼邀请函正式公开",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5241785,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国乘客称遭美联航强行换座": {
+      "key": "中国乘客称遭美联航强行换座",
+      "title": "中国乘客称遭美联航强行换座",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 5035644,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "台学者台湾脆弱性极大": {
+      "key": "台学者台湾脆弱性极大",
+      "title": "台学者：台湾脆弱性极大",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 4956239,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "短剧进入大改名时代": {
+      "key": "短剧进入大改名时代",
+      "title": "短剧进入大改名时代",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 4735678,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "比特币为何被冷落": {
+      "key": "比特币为何被冷落",
+      "title": "比特币为何被冷落",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 4484591,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "ai吓跌了比特币": {
+      "key": "ai吓跌了比特币",
+      "title": "AI吓跌了比特币",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 4470381,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "辽宁男子将22辆自行车扔河里被刑拘": {
+      "key": "辽宁男子将22辆自行车扔河里被刑拘",
+      "title": "辽宁男子将22辆自行车扔河里被刑拘",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 4372492,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "新055大驱首次亮相": {
+      "key": "新055大驱首次亮相",
+      "title": "新055大驱首次亮相",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3967775,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "气象局启动重大气象灾害四级应急响应": {
+      "key": "气象局启动重大气象灾害四级应急响应",
+      "title": "气象局启动重大气象灾害四级应急响应",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3797778,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "逼黄仁勋指鹿为马俩美政客被扒": {
+      "key": "逼黄仁勋指鹿为马俩美政客被扒",
+      "title": "逼黄仁勋“指鹿为马” 俩美政客被扒",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3712006,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "巩俐将出演个人首部电视剧": {
+      "key": "巩俐将出演个人首部电视剧",
+      "title": "巩俐将出演个人首部电视剧",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3671672,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "055型导弹驱逐舰上新啦": {
+      "key": "055型导弹驱逐舰上新啦",
+      "title": "055型导弹驱逐舰上新啦",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3602133,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "株洲一株成名": {
+      "key": "株洲一株成名",
+      "title": "株洲 一株成名",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3415226,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "世界最快高铁列车完成设计定型": {
+      "key": "世界最快高铁列车完成设计定型",
+      "title": "世界最快高铁列车完成设计定型",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3322267,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "抢先看传说中的找航母神器": {
+      "key": "抢先看传说中的找航母神器",
+      "title": "抢先看传说中的“找航母神器”",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3241387,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "疑似vogue另一个编辑聊天记录": {
+      "key": "疑似vogue另一个编辑聊天记录",
+      "title": "疑似VOGUE另一个编辑聊天记录",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3118200,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "男孩本想耍帅结果出了洋相": {
+      "key": "男孩本想耍帅结果出了洋相",
+      "title": "男孩本想耍帅 结果出了洋相",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3100203,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "ai真的能够攻破比特币吗": {
+      "key": "ai真的能够攻破比特币吗",
+      "title": "AI真的能够攻破比特币吗",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 3006111,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "航母三件套同框现场人员激动欢呼": {
+      "key": "航母三件套同框现场人员激动欢呼",
+      "title": "航母三件套同框 现场人员激动欢呼",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 2226982,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "国内金饰克价涨至1137元": {
+      "key": "国内金饰克价涨至1137元",
+      "title": "国内金饰克价涨至1137元",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 2015056,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "第一次看到抑郁症发病全过程": {
+      "key": "第一次看到抑郁症发病全过程",
+      "title": "第一次看到抑郁症发病全过程",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1649434,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "特斯拉fsdv1438国内试驾体验": {
+      "key": "特斯拉fsdv1438国内试驾体验",
+      "title": "特斯拉FSD V14.3.8国内试驾体验",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1492790,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "当前中国经济问答": {
+      "key": "当前中国经济问答",
+      "title": "当前中国经济问答",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1376543,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "全新至境世家上市3699万起售": {
+      "key": "全新至境世家上市3699万起售",
+      "title": "全新至境世家上市36.99万起售",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1227590,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "李小龙女儿回顺德在父亲铜像前献花": {
+      "key": "李小龙女儿回顺德在父亲铜像前献花",
+      "title": "李小龙女儿回顺德在父亲铜像前献花",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1222193,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "福鼎隧道事故有司机带6人逃生": {
+      "key": "福鼎隧道事故有司机带6人逃生",
+      "title": "福鼎隧道事故有司机带6人逃生",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1119727,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "12岁少年踩断华人厨师气管": {
+      "key": "12岁少年踩断华人厨师气管",
+      "title": "12岁少年踩断华人厨师气管",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1099673,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "沈海高速火灾现场监控画面曝光": {
+      "key": "沈海高速火灾现场监控画面曝光",
+      "title": "沈海高速火灾现场监控画面曝光",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1024088,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "大v歼10挂小型鹰击21意义重大": {
+      "key": "大v歼10挂小型鹰击21意义重大",
+      "title": "大V：歼10挂小型鹰击21意义重大",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 1000647,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "尖叫之夜杨紫c位": {
+      "key": "尖叫之夜杨紫c位",
+      "title": "尖叫之夜杨紫C位",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 958213,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "湖北舰靠泊珠海高栏港": {
+      "key": "湖北舰靠泊珠海高栏港",
+      "title": "湖北舰靠泊珠海高栏港",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 905423,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "鸿蒙星光盛典见证中国系统亿级底气": {
+      "key": "鸿蒙星光盛典见证中国系统亿级底气",
+      "title": "鸿蒙星光盛典见证中国系统亿级底气",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 741297,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "疾风劲草好看吗": {
+      "key": "疾风劲草好看吗",
+      "title": "《疾风劲草》好看吗",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 606923,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "隧道内每隔250米就有1条逃生通道": {
+      "key": "隧道内每隔250米就有1条逃生通道",
+      "title": "隧道内每隔250米就有1条逃生通道",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 595930,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "詹姆斯开启脚步教学": {
+      "key": "詹姆斯开启脚步教学",
+      "title": "詹姆斯开启脚步教学",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 549167,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "特斯拉fsd值得买吗": {
+      "key": "特斯拉fsd值得买吗",
+      "title": "特斯拉FSD值得买吗",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 449619,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "老一辈吃尽时代红利的松弛感": {
+      "key": "老一辈吃尽时代红利的松弛感",
+      "title": "老一辈吃尽时代红利的松弛感",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 392693,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "霍启山娜然婚礼邀请函": {
+      "key": "霍启山娜然婚礼邀请函",
+      "title": "霍启山娜然婚礼邀请函",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 387707,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "隧道起火千万别倒车": {
+      "key": "隧道起火千万别倒车",
+      "title": "隧道起火千万别倒车",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 377288,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "千万遗产每月15万生活费": {
+      "key": "千万遗产每月15万生活费",
+      "title": "千万遗产每月1.5万生活费",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 375589,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "四川阿坝州2027年有连续15天超长假": {
+      "key": "四川阿坝州2027年有连续15天超长假",
+      "title": "四川阿坝州2027年有连续15天超长假",
+      "firstSeenAt": "2026-12-05 13:13",
+      "lastSeenAt": "2026-12-05 13:13",
+      "seenCount": 1,
+      "lastScore": 368117,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
     }
   },
-  "lastUpdatedAt": "2026-12-04 20:03",
+  "lastUpdatedAt": "2026-12-05 13:13",
   "stats": {
     "new": 72,
     "continued": 8,
-    "dropped": 73
+    "dropped": 145
   }
 }

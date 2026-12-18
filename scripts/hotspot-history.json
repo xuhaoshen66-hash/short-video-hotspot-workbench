@@ -208290,8 +208290,8 @@
       "key": "国务院关于修改住房公积金管理条例的决定",
       "title": "国务院关于修改《住房公积金管理条例》的决定",
       "firstSeenAt": "2026-08-18 17:21",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 298,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 299,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -265199,8 +265199,8 @@
       "key": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "firstSeenAt": "2026-09-10 21:12",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 223,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 224,
       "lastScore": 54250000,
       "platforms": [
         "中国政府网"
@@ -267900,11 +267900,12 @@
       "key": "中纪委连打两虎",
       "title": "中纪委连打两“虎”",
       "firstSeenAt": "2026-09-11 21:06",
-      "lastSeenAt": "2026-12-11 20:49",
-      "seenCount": 2,
-      "lastScore": 6752987,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 3,
+      "lastScore": 14926804,
       "platforms": [
-        "百度"
+        "百度",
+        "今日头条"
       ],
       "lifecycle": "热度上升"
     },
@@ -284448,8 +284449,8 @@
       "key": "国务院办公厅转发文化和旅游部等部门关于促进房车消费的若干措施的通知",
       "title": "国务院办公厅转发文化和旅游部等部门《关于促进房车消费的若干措施》的通知",
       "firstSeenAt": "2026-09-18 21:15",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 183,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 184,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -309248,8 +309249,8 @@
       "key": "国务院关于医疗康复护理扩容提升工程实施方案的批复",
       "title": "国务院关于《医疗康复护理扩容提升工程实施方案》的批复",
       "firstSeenAt": "2026-09-29 23:13",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 167,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 168,
       "lastScore": 45150000,
       "platforms": [
         "中国政府网"
@@ -310848,8 +310849,8 @@
       "key": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "title": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "firstSeenAt": "2026-09-30 23:27",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 165,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 166,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -387481,8 +387482,8 @@
       "key": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "firstSeenAt": "2026-11-10 03:19",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 69,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 70,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -445820,13 +445821,13 @@
       "key": "一下雪就停课真的是孩子变娇气了吗",
       "title": "一下雪就停课真的是孩子变娇气了吗",
       "firstSeenAt": "2026-12-18 11:13",
-      "lastSeenAt": "2026-12-18 11:13",
-      "seenCount": 1,
-      "lastScore": 10728130,
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 2,
+      "lastScore": 752003,
       "platforms": [
         "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "媒体郑智口碑满分却无人下单": {
       "key": "媒体郑智口碑满分却无人下单",
@@ -446393,12 +446394,879 @@
         "微博"
       ],
       "lifecycle": "新增"
+    },
+    "山东青州城乡居民医保集中缴费将截止": {
+      "key": "山东青州城乡居民医保集中缴费将截止",
+      "title": "山东青州城乡居民医保集中缴费将截止",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 204944,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国红薯条在韩国火了": {
+      "key": "中国红薯条在韩国火了",
+      "title": "中国红薯条在韩国火了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6944691,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "猎头今年赚翻了": {
+      "key": "猎头今年赚翻了",
+      "title": "猎头今年赚翻了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 7143690,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "女子穿雪地靴出门滑倒4根骨头骨裂": {
+      "key": "女子穿雪地靴出门滑倒4根骨头骨裂",
+      "title": "女子穿雪地靴出门滑倒 4根骨头骨裂",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 7329944,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "医生警惕环境荷尔蒙损害生育能力": {
+      "key": "医生警惕环境荷尔蒙损害生育能力",
+      "title": "医生：警惕环境荷尔蒙损害生育能力",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4173246,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "为各国人民谋福祉的历史担当": {
+      "key": "为各国人民谋福祉的历史担当",
+      "title": "为各国人民谋福祉的历史担当",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 15808594,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "梁潮平被开除党籍": {
+      "key": "梁潮平被开除党籍",
+      "title": "梁潮平被开除党籍",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6368847,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "贷款70万买迈巴赫跑网约车": {
+      "key": "贷款70万买迈巴赫跑网约车",
+      "title": "贷款70万买迈巴赫跑网约车",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 344065,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "人民日报心疼骑手不点外卖有错吗": {
+      "key": "人民日报心疼骑手不点外卖有错吗",
+      "title": "人民日报：心疼骑手不点外卖有错吗",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6082602,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "今年谷爱凌收入168亿郑钦文164亿": {
+      "key": "今年谷爱凌收入168亿郑钦文164亿",
+      "title": "今年谷爱凌收入1.68亿郑钦文1.64亿",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5810096,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "春晚官宣吉祥物星星人被炒到388元": {
+      "key": "春晚官宣吉祥物星星人被炒到388元",
+      "title": "春晚官宣吉祥物 星星人被炒到388元",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5617514,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "福建宁德中出80注双色球一等奖": {
+      "key": "福建宁德中出80注双色球一等奖",
+      "title": "福建宁德中出80注双色球一等奖",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 8327065,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "南方冷得入心入肺": {
+      "key": "南方冷得入心入肺",
+      "title": "南方冷得入心入肺",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 7711927,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国三农成绩单来了": {
+      "key": "中国三农成绩单来了",
+      "title": "中国三农成绩单来了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 7619252,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "日本72级地震画面监控狂晃近30秒": {
+      "key": "日本72级地震画面监控狂晃近30秒",
+      "title": "日本7.2级地震画面：监控狂晃近30秒",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 7522791,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "00后创业者称将筹资千亿造机器人": {
+      "key": "00后创业者称将筹资千亿造机器人",
+      "title": "00后创业者称将筹资千亿造机器人",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1514349,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "明年5000万部新手机用二手内存": {
+      "key": "明年5000万部新手机用二手内存",
+      "title": "明年5000万部新手机用二手内存",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 7231650,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "涉喀什马鞍山两条文旅信息不实": {
+      "key": "涉喀什马鞍山两条文旅信息不实",
+      "title": "涉喀什马鞍山两条文旅信息不实",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6854387,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "距地球115光年传来神秘射电信号": {
+      "key": "距地球115光年传来神秘射电信号",
+      "title": "距地球11.5光年 传来神秘射电信号",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6661576,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "张灼华被开除公职": {
+      "key": "张灼华被开除公职",
+      "title": "张灼华被开除公职",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6572089,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "洛阳大笑操火了": {
+      "key": "洛阳大笑操火了",
+      "title": "洛阳大笑操火了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6186730,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "北海道地震": {
+      "key": "北海道地震",
+      "title": "北海道地震",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 6140988,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "黄子韬徐艺洋儿子长这么高了": {
+      "key": "黄子韬徐艺洋儿子长这么高了",
+      "title": "黄子韬徐艺洋儿子长这么高了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4913345,
+      "platforms": [
+        "百度",
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "石破茂嘲高市早苗又站最后一排": {
+      "key": "石破茂嘲高市早苗又站最后一排",
+      "title": "石破茂嘲高市早苗：又站最后一排",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5991864,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "不建议贴私密贴泡温泉": {
+      "key": "不建议贴私密贴泡温泉",
+      "title": "不建议贴“私密贴”泡温泉",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5907143,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "八旬母亲寒夜陪50岁儿子摆摊洗车": {
+      "key": "八旬母亲寒夜陪50岁儿子摆摊洗车",
+      "title": "八旬母亲寒夜陪50岁儿子摆摊洗车",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5703094,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "游乐场多名男子隔玻璃亲吻美人鱼": {
+      "key": "游乐场多名男子隔玻璃亲吻美人鱼",
+      "title": "游乐场多名男子隔玻璃亲吻美人鱼",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5328175,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "福建体育局拟对李雯雯等记大功": {
+      "key": "福建体育局拟对李雯雯等记大功",
+      "title": "福建体育局拟对李雯雯等记大功",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 5051601,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "大暴雪特大暴雪来了预报图都紫了": {
+      "key": "大暴雪特大暴雪来了预报图都紫了",
+      "title": "大暴雪特大暴雪来了 预报图都紫了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4839880,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "许昆林当选辽宁省委书记": {
+      "key": "许昆林当选辽宁省委书记",
+      "title": "许昆林当选辽宁省委书记",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4651321,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "美国为何突然愿意卖芯片给中国": {
+      "key": "美国为何突然愿意卖芯片给中国",
+      "title": "美国为何突然愿意卖芯片给中国",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4549355,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "冷冷冷全国冰冻线地图来了": {
+      "key": "冷冷冷全国冰冻线地图来了",
+      "title": "冷冷冷！全国冰冻线地图来了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4379494,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "甲亢哥问何猷君是不是亿万富翁": {
+      "key": "甲亢哥问何猷君是不是亿万富翁",
+      "title": "甲亢哥问何猷君是不是亿万富翁",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3110779,
+      "platforms": [
+        "今日头条",
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "广州全市发寒冷预警": {
+      "key": "广州全市发寒冷预警",
+      "title": "广州全市发寒冷预警",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4258419,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "广西降温有多冷猫猫狗狗组团烤火": {
+      "key": "广西降温有多冷猫猫狗狗组团烤火",
+      "title": "广西降温有多冷 猫猫狗狗组团烤火",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4116427,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "曝沙丘3点映取消": {
+      "key": "曝沙丘3点映取消",
+      "title": "曝《沙丘3》点映取消",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 4092465,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "字节把一批90后推上牌桌": {
+      "key": "字节把一批90后推上牌桌",
+      "title": "字节把一批90后推上牌桌",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3885210,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "石破茂嘲讽高市早苗又站最后一排": {
+      "key": "石破茂嘲讽高市早苗又站最后一排",
+      "title": "石破茂嘲讽高市早苗又站最后一排",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3724697,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "下雪之后记得及时洗车": {
+      "key": "下雪之后记得及时洗车",
+      "title": "下雪之后记得及时洗车",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3516295,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "乐华1250万股激励能留住王一博吗": {
+      "key": "乐华1250万股激励能留住王一博吗",
+      "title": "乐华1250万股激励能留住王一博吗",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3432607,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "我国又一重复使用火箭验证垂直起降": {
+      "key": "我国又一重复使用火箭验证垂直起降",
+      "title": "我国又一重复使用火箭验证垂直起降",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3370245,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "胡先煦童年央视快板片段走红": {
+      "key": "胡先煦童年央视快板片段走红",
+      "title": "胡先煦童年央视快板片段走红",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3303036,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "卖了21年乐高为何又把乐园买回来": {
+      "key": "卖了21年乐高为何又把乐园买回来",
+      "title": "卖了21年 乐高为何又把乐园买回来",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3104089,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "涉喀什马鞍山两条文旅信息均不实": {
+      "key": "涉喀什马鞍山两条文旅信息均不实",
+      "title": "涉喀什、马鞍山两条文旅信息均不实",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 3049524,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "被问想对马科斯说什么莎拉竖起中指": {
+      "key": "被问想对马科斯说什么莎拉竖起中指",
+      "title": "被问想对马科斯说什么莎拉竖起中指",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 2259143,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "辽宁舰远洋训练60天未靠港意味着什么": {
+      "key": "辽宁舰远洋训练60天未靠港意味着什么",
+      "title": "辽宁舰远洋训练60天未靠港意味着什么",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1849630,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "莎拉遭罢免后首次公开现身": {
+      "key": "莎拉遭罢免后首次公开现身",
+      "title": "莎拉遭罢免后首次公开现身",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1673614,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "副部级张灼华被开除公职搞权色交易": {
+      "key": "副部级张灼华被开除公职搞权色交易",
+      "title": "副部级张灼华被开除公职：搞权色交易",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1370239,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "人民日报谈百万捐款实为1毛": {
+      "key": "人民日报谈百万捐款实为1毛",
+      "title": "人民日报谈百万捐款实为1毛",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1239844,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "黄金会重演失去的三年吗": {
+      "key": "黄金会重演失去的三年吗",
+      "title": "黄金会重演失去的三年吗",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1121857,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "女篮中锋张子宇单脚连续跳绳无压力": {
+      "key": "女篮中锋张子宇单脚连续跳绳无压力",
+      "title": "女篮中锋张子宇单脚连续跳绳无压力",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 1015098,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "女生修手机钱不够店主免单": {
+      "key": "女生修手机钱不够店主免单",
+      "title": "女生修手机钱不够 店主免单",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 918499,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "suk青稚白小纯": {
+      "key": "suk青稚白小纯",
+      "title": "suk 青稚白小纯",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 864663,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "强基层补短板夯实全民健康根基": {
+      "key": "强基层补短板夯实全民健康根基",
+      "title": "强基层补短板夯实全民健康根基",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 686024,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "在外裤里穿宽松的裤子才会暖和": {
+      "key": "在外裤里穿宽松的裤子才会暖和",
+      "title": "在外裤里穿宽松的裤子才会暖和",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 653265,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "当前阶段炒股最忌讳什么操作": {
+      "key": "当前阶段炒股最忌讳什么操作",
+      "title": "当前阶段炒股最忌讳什么操作",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 615688,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "于东来复购的坦克700部分新车已抵达": {
+      "key": "于东来复购的坦克700部分新车已抵达",
+      "title": "于东来复购的坦克700部分新车已抵达",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 557097,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "沙丘3服装争议": {
+      "key": "沙丘3服装争议",
+      "title": "沙丘3服装争议",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 485987,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "外交部回应卢卡申科涉华表态": {
+      "key": "外交部回应卢卡申科涉华表态",
+      "title": "外交部回应卢卡申科涉华表态",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 456113,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "男子上厕所突发主动脉夹层": {
+      "key": "男子上厕所突发主动脉夹层",
+      "title": "男子上厕所突发主动脉夹层",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 412708,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "中方回应日本新安保三文件严正交涉": {
+      "key": "中方回应日本新安保三文件严正交涉",
+      "title": "中方回应日本新安保三文件：严正交涉",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 373433,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "7个月男婴疑卡床边围栏窒息身亡": {
+      "key": "7个月男婴疑卡床边围栏窒息身亡",
+      "title": "7个月男婴疑卡床边围栏窒息身亡",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 363138,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "侯明昊花少6正常人": {
+      "key": "侯明昊花少6正常人",
+      "title": "侯明昊花少6正常人",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 360584,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "章莹颖遇害近10年连头发都找不到": {
+      "key": "章莹颖遇害近10年连头发都找不到",
+      "title": "章莹颖遇害近10年连头发都找不到",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 359436,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "tfboys私下聚会": {
+      "key": "tfboys私下聚会",
+      "title": "TFBOYS 私下聚会",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 356208,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "朱铭骏家属发布讣告": {
+      "key": "朱铭骏家属发布讣告",
+      "title": "朱铭骏家属发布讣告",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 350491,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "青稚听到白小纯留给青稚的反应": {
+      "key": "青稚听到白小纯留给青稚的反应",
+      "title": "青稚听到白小纯留给青稚的反应",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 347223,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "买车的底层逻辑不一样了": {
+      "key": "买车的底层逻辑不一样了",
+      "title": "买车的底层逻辑不一样了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 346071,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "刘宇宁回丹东哭了": {
+      "key": "刘宇宁回丹东哭了",
+      "title": "刘宇宁回丹东哭了",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 345576,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "男子订婚后因是试管婴儿被退婚": {
+      "key": "男子订婚后因是试管婴儿被退婚",
+      "title": "男子订婚后因是试管婴儿被退婚",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 345195,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "何猷君邀请甲亢哥去家里": {
+      "key": "何猷君邀请甲亢哥去家里",
+      "title": "何猷君邀请甲亢哥去家里",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 343458,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "俄士兵临终说我爱你妻子吼怎么拿钱": {
+      "key": "俄士兵临终说我爱你妻子吼怎么拿钱",
+      "title": "俄士兵临终说我爱你妻子吼怎么拿钱",
+      "firstSeenAt": "2026-12-18 23:29",
+      "lastSeenAt": "2026-12-18 23:29",
+      "seenCount": 1,
+      "lastScore": 342808,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
     }
   },
-  "lastUpdatedAt": "2026-12-18 11:13",
+  "lastUpdatedAt": "2026-12-18 23:29",
   "stats": {
-    "new": 64,
-    "continued": 16,
-    "dropped": 206
+    "new": 72,
+    "continued": 8,
+    "dropped": 73
   }
 }

@@ -208290,8 +208290,8 @@
       "key": "国务院关于修改住房公积金管理条例的决定",
       "title": "国务院关于修改《住房公积金管理条例》的决定",
       "firstSeenAt": "2026-08-18 17:21",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 317,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 318,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -265199,8 +265199,8 @@
       "key": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "firstSeenAt": "2026-09-10 21:12",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 242,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 243,
       "lastScore": 54250000,
       "platforms": [
         "中国政府网"
@@ -284449,8 +284449,8 @@
       "key": "国务院办公厅转发文化和旅游部等部门关于促进房车消费的若干措施的通知",
       "title": "国务院办公厅转发文化和旅游部等部门《关于促进房车消费的若干措施》的通知",
       "firstSeenAt": "2026-09-18 21:15",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 202,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 203,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -309249,8 +309249,8 @@
       "key": "国务院关于医疗康复护理扩容提升工程实施方案的批复",
       "title": "国务院关于《医疗康复护理扩容提升工程实施方案》的批复",
       "firstSeenAt": "2026-09-29 23:13",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 186,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 187,
       "lastScore": 45150000,
       "platforms": [
         "中国政府网"
@@ -310849,8 +310849,8 @@
       "key": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "title": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "firstSeenAt": "2026-09-30 23:27",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 184,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 185,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -387482,8 +387482,8 @@
       "key": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "firstSeenAt": "2026-11-10 03:19",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 88,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 89,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -461796,13 +461796,14 @@
       "key": "幽门螺杆菌致癌量排第一",
       "title": "幽门螺杆菌致癌量排第一",
       "firstSeenAt": "2026-12-27 11:26",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 1,
-      "lastScore": 6079630,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 2,
+      "lastScore": 7631329,
       "platforms": [
-        "百度"
+        "百度",
+        "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度上升"
     },
     "古巴领导人最新发声不会投降": {
       "key": "古巴领导人最新发声不会投降",
@@ -461976,13 +461977,13 @@
       "key": "那英唱了王菲的主角",
       "title": "那英唱了王菲的《主角》",
       "firstSeenAt": "2026-12-27 11:26",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 1,
-      "lastScore": 4166004,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 2,
+      "lastScore": 1141407,
       "platforms": [
         "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "多国受超强厄尔尼诺影响遇极端天气": {
       "key": "多国受超强厄尔尼诺影响遇极端天气",
@@ -462049,14 +462050,14 @@
       "key": "华晨宇肋骨摔断了",
       "title": "华晨宇肋骨摔断了",
       "firstSeenAt": "2026-12-27 11:26",
-      "lastSeenAt": "2026-12-27 11:26",
-      "seenCount": 1,
-      "lastScore": 1985436,
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 2,
+      "lastScore": 692298,
       "platforms": [
         "今日头条",
         "微博"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "王楚钦跑到对面球台接高球": {
       "key": "王楚钦跑到对面球台接高球",
@@ -462333,12 +462334,869 @@
         "微博"
       ],
       "lifecycle": "新增"
+    },
+    "税务总局回应个税app更名": {
+      "key": "税务总局回应个税app更名",
+      "title": "税务总局回应个税APP更名",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 143137,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "多地提高医保最低缴费年限": {
+      "key": "多地提高医保最低缴费年限",
+      "title": "多地提高医保最低缴费年限",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 5619684,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "茅台董事长少喝酒喝好酒将成主流": {
+      "key": "茅台董事长少喝酒喝好酒将成主流",
+      "title": "茅台董事长：少喝酒喝好酒将成主流",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 10631023,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "提高医保缴费年限要补上解释沟通": {
+      "key": "提高医保缴费年限要补上解释沟通",
+      "title": "提高医保缴费年限要补上解释沟通",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 256129,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "全球仍有约65亿人无法获得食物": {
+      "key": "全球仍有约65亿人无法获得食物",
+      "title": "全球仍有约6.5亿人无法获得食物",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 7041331,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "为世界经济开辟更广阔发展空间": {
+      "key": "为世界经济开辟更广阔发展空间",
+      "title": "为世界经济开辟更广阔发展空间",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 15807946,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "伊拉克战备警戒级别提升至最高级": {
+      "key": "伊拉克战备警戒级别提升至最高级",
+      "title": "伊拉克战备警戒级别提升至最高级",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 5241656,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "京沪高铁告别和谐号": {
+      "key": "京沪高铁告别和谐号",
+      "title": "京沪高铁告别和谐号",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 10911582,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "江西省委原常委任珠峰被查": {
+      "key": "江西省委原常委任珠峰被查",
+      "title": "江西省委原常委任珠峰被查",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6976509,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "跨年冷空气来袭气温将大幅回落": {
+      "key": "跨年冷空气来袭气温将大幅回落",
+      "title": "跨年冷空气来袭 气温将大幅回落",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6829485,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "央视暗访企业时一人跑来通风报信": {
+      "key": "央视暗访企业时一人跑来通风报信",
+      "title": "央视暗访企业时一人跑来通风报信",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 7712706,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "外贸蓄能突围的增长答卷": {
+      "key": "外贸蓄能突围的增长答卷",
+      "title": "外贸蓄能突围的增长答卷",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 7615823,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "插座倒装隐患极大": {
+      "key": "插座倒装隐患极大",
+      "title": "插座倒装隐患极大",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 7522597,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "我的孩子只剩两块10厘米碎片": {
+      "key": "我的孩子只剩两块10厘米碎片",
+      "title": "“我的孩子只剩两块10厘米碎片”",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 7428860,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "任珠峰被查曾因39死火灾被问责": {
+      "key": "任珠峰被查曾因39死火灾被问责",
+      "title": "任珠峰被查 曾因39死火灾被问责",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 7237960,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "洗涤剂泡沫越多效果越好不实": {
+      "key": "洗涤剂泡沫越多效果越好不实",
+      "title": "洗涤剂泡沫越多效果越好？不实",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6856498,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "少年骑电车超速失控摔倒被碾身亡": {
+      "key": "少年骑电车超速失控摔倒被碾身亡",
+      "title": "少年骑电车超速失控摔倒被碾身亡",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6762626,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "石榴姐坐路边摊吃早餐无人识": {
+      "key": "石榴姐坐路边摊吃早餐无人识",
+      "title": "“石榴姐”坐路边摊吃早餐无人识",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6668534,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "金手镯价格一掉就是一万多": {
+      "key": "金手镯价格一掉就是一万多",
+      "title": "金手镯价格一掉就是一万多",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 382847,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "地球已经不能满足基建狂魔了": {
+      "key": "地球已经不能满足基建狂魔了",
+      "title": "地球已经不能满足“基建狂魔”了",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6373778,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "前11个月高技术产业引资同比增长265": {
+      "key": "前11个月高技术产业引资同比增长265",
+      "title": "前11个月 高技术产业引资同比增长26.5%",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6248004,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "外科医生给香肠打手术结利落精准": {
+      "key": "外科医生给香肠打手术结利落精准",
+      "title": "外科医生给香肠打手术结利落精准",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6178856,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "仲景食品今麦郎等被军采书面警告": {
+      "key": "仲景食品今麦郎等被军采书面警告",
+      "title": "仲景食品、今麦郎等被军采书面警告",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 6095883,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "老外被中国高铁硬控": {
+      "key": "老外被中国高铁硬控",
+      "title": "老外被中国高铁硬控",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4455534,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "600克超早产宝宝打怪146天后平安回家": {
+      "key": "600克超早产宝宝打怪146天后平安回家",
+      "title": "600克超早产宝宝打怪146天后平安回家",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 5428442,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "捐赠藏品下落不明上海开展联合调查": {
+      "key": "捐赠藏品下落不明上海开展联合调查",
+      "title": "捐赠藏品下落不明 上海：开展联合调查",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 5040484,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "3岁萌娃背诵奶音版满江红": {
+      "key": "3岁萌娃背诵奶音版满江红",
+      "title": "3岁萌娃背诵奶音版《满江红》",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4937766,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "马天宇合不合适只有自己知道": {
+      "key": "马天宇合不合适只有自己知道",
+      "title": "马天宇：合不合适只有自己知道",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4766307,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "比亚迪为三百万用户免费升级城市领航": {
+      "key": "比亚迪为三百万用户免费升级城市领航",
+      "title": "比亚迪为三百万用户免费升级城市领航",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4628635,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "8位市长排队争企业15分钟": {
+      "key": "8位市长排队争企业15分钟",
+      "title": "8位市长排队争企业15分钟",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4359266,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国游客经历北海道十年一遇强降雪": {
+      "key": "中国游客经历北海道十年一遇强降雪",
+      "title": "中国游客经历北海道十年一遇强降雪",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4254586,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "聊天内容打码被ai轻松还原民警提醒": {
+      "key": "聊天内容打码被ai轻松还原民警提醒",
+      "title": "聊天内容打码被AI轻松还原 民警提醒",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 4089716,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "近半数人胃里有幽门螺杆菌": {
+      "key": "近半数人胃里有幽门螺杆菌",
+      "title": "近半数人胃里有幽门螺杆菌",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 3975340,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "美军大批空中加油机调往佛罗里达": {
+      "key": "美军大批空中加油机调往佛罗里达",
+      "title": "美军大批空中加油机调往佛罗里达",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 3789606,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "我美吗你跑出去的那一瞬间绝美": {
+      "key": "我美吗你跑出去的那一瞬间绝美",
+      "title": "“我美吗” 你跑出去的那一瞬间绝美",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 3603169,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "杨超越现身羊年春晚彩排": {
+      "key": "杨超越现身羊年春晚彩排",
+      "title": "杨超越现身羊年春晚彩排",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 3337707,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "想老得慢一点蛋白质要吃够": {
+      "key": "想老得慢一点蛋白质要吃够",
+      "title": "想老得慢一点蛋白质要吃够",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 2540248,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "余承东现身刘德华演唱会": {
+      "key": "余承东现身刘德华演唱会",
+      "title": "余承东现身刘德华演唱会",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 2298512,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "任泽平2027经济十大预测": {
+      "key": "任泽平2027经济十大预测",
+      "title": "任泽平：2027经济十大预测",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 1881862,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "16岁女生持刀伤人被抓": {
+      "key": "16岁女生持刀伤人被抓",
+      "title": "16岁女生持刀伤人被抓",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 1707059,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国车企洗牌谁是最大赢家": {
+      "key": "中国车企洗牌谁是最大赢家",
+      "title": "中国车企洗牌谁是最大赢家",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 1394118,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "走路快慢与寿命长短有关吗": {
+      "key": "走路快慢与寿命长短有关吗",
+      "title": "走路快慢与寿命长短有关吗",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 845575,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国空间站有位在轨两年的老员工": {
+      "key": "中国空间站有位在轨两年的老员工",
+      "title": "中国空间站有位在轨两年的老员工",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 708568,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "民营火箭一箭12星意味什么": {
+      "key": "民营火箭一箭12星意味什么",
+      "title": "民营火箭一箭12星意味什么",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 626417,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "燃油车贬值速度超电车了吗": {
+      "key": "燃油车贬值速度超电车了吗",
+      "title": "燃油车贬值速度超电车了吗",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 566806,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "曝孙怡吴宜泽恋情": {
+      "key": "曝孙怡吴宜泽恋情",
+      "title": "曝孙怡吴宜泽恋情",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 512867,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "2岁半男孩身高1米体重超40斤": {
+      "key": "2岁半男孩身高1米体重超40斤",
+      "title": "2岁半男孩身高1米体重超40斤",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 464061,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "九号组了场ag狼队电竞王者局": {
+      "key": "九号组了场ag狼队电竞王者局",
+      "title": "九号组了场AG狼队电竞王者局",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 454179,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "胖东来小羊吊坠每人限购1件": {
+      "key": "胖东来小羊吊坠每人限购1件",
+      "title": "胖东来小羊吊坠每人限购1件",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 453547,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "杨超越春晚小品": {
+      "key": "杨超越春晚小品",
+      "title": "杨超越春晚 小品",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 452283,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "2岁妹妹被7岁姐姐无故推倒缝4针": {
+      "key": "2岁妹妹被7岁姐姐无故推倒缝4针",
+      "title": "2岁妹妹被7岁姐姐无故推倒缝4针",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 449130,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "导演晒金晨王楚然团队朋友圈截图": {
+      "key": "导演晒金晨王楚然团队朋友圈截图",
+      "title": "导演晒金晨王楚然团队朋友圈截图",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 445541,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "蒙古国白灾黄羊跳围栏涌入内蒙": {
+      "key": "蒙古国白灾黄羊跳围栏涌入内蒙",
+      "title": "蒙古国白灾黄羊跳围栏涌入内蒙",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 441028,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "黄多多晒弟弟妹妹合照": {
+      "key": "黄多多晒弟弟妹妹合照",
+      "title": "黄多多晒弟弟妹妹合照",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 435357,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "梁靖崑趴下给王楚钦让位": {
+      "key": "梁靖崑趴下给王楚钦让位",
+      "title": "梁靖崑趴下给王楚钦让位",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 434493,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "有了ai后最大的受益人出现了": {
+      "key": "有了ai后最大的受益人出现了",
+      "title": "有了AI后最大的受益人出现了",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 431752,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "tim称影视飓风几乎没人用手剪片": {
+      "key": "tim称影视飓风几乎没人用手剪片",
+      "title": "Tim称影视飓风几乎没人用手剪片",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 430813,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "去过澳门的人嘴是真严啊": {
+      "key": "去过澳门的人嘴是真严啊",
+      "title": "去过澳门的人嘴是真严啊",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 427188,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "患者带狗进病房还让狗上病床": {
+      "key": "患者带狗进病房还让狗上病床",
+      "title": "患者带狗进病房还让狗上病床",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 424983,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "国内名山为何集体患上负债病": {
+      "key": "国内名山为何集体患上负债病",
+      "title": "国内名山为何集体患上负债病",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 419900,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "alantc以后不会输了": {
+      "key": "alantc以后不会输了",
+      "title": "Alan TC以后不会输了",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 417594,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "xtns出道预告": {
+      "key": "xtns出道预告",
+      "title": "XTNS出道预告",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 382872,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "古巴局势或出现四种走向": {
+      "key": "古巴局势或出现四种走向",
+      "title": "古巴局势或出现四种走向",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 382592,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "花花回应": {
+      "key": "花花回应",
+      "title": "花花回应",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 382443,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "网络安全会是明年最硬的赛道吗": {
+      "key": "网络安全会是明年最硬的赛道吗",
+      "title": "网络安全会是明年最硬的赛道吗",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 379941,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "任珠峰落马曾因江西39死火灾被问责": {
+      "key": "任珠峰落马曾因江西39死火灾被问责",
+      "title": "任珠峰落马 曾因江西39死火灾被问责",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 343785,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "童家堡告别白小纯": {
+      "key": "童家堡告别白小纯",
+      "title": "童家堡告别白小纯",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 334127,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "比亚迪智能化发布会": {
+      "key": "比亚迪智能化发布会",
+      "title": "比亚迪智能化发布会",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 298201,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "舅妈问要不要买衣服我客气说不要": {
+      "key": "舅妈问要不要买衣服我客气说不要",
+      "title": "舅妈问要不要买衣服我客气说不要",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 292184,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "雪乡宠客新高度箱子比人先落地": {
+      "key": "雪乡宠客新高度箱子比人先落地",
+      "title": "雪乡宠客新高度 箱子比人先落地",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 281467,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "孙怡喜欢的都长一个样子": {
+      "key": "孙怡喜欢的都长一个样子",
+      "title": "孙怡喜欢的都长一个样子",
+      "firstSeenAt": "2026-12-27 23:46",
+      "lastSeenAt": "2026-12-27 23:46",
+      "seenCount": 1,
+      "lastScore": 273762,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
     }
   },
-  "lastUpdatedAt": "2026-12-27 11:26",
+  "lastUpdatedAt": "2026-12-27 23:46",
   "stats": {
-    "new": 68,
-    "continued": 12,
-    "dropped": 210
+    "new": 71,
+    "continued": 9,
+    "dropped": 71
   }
 }

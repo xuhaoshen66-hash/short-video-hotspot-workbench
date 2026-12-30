@@ -208290,8 +208290,8 @@
       "key": "国务院关于修改住房公积金管理条例的决定",
       "title": "国务院关于修改《住房公积金管理条例》的决定",
       "firstSeenAt": "2026-08-18 17:21",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 323,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 324,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -265199,8 +265199,8 @@
       "key": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
       "firstSeenAt": "2026-09-10 21:12",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 248,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 249,
       "lastScore": 54250000,
       "platforms": [
         "中国政府网"
@@ -284449,8 +284449,8 @@
       "key": "国务院办公厅转发文化和旅游部等部门关于促进房车消费的若干措施的通知",
       "title": "国务院办公厅转发文化和旅游部等部门《关于促进房车消费的若干措施》的通知",
       "firstSeenAt": "2026-09-18 21:15",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 208,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 209,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -309249,8 +309249,8 @@
       "key": "国务院关于医疗康复护理扩容提升工程实施方案的批复",
       "title": "国务院关于《医疗康复护理扩容提升工程实施方案》的批复",
       "firstSeenAt": "2026-09-29 23:13",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 192,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 193,
       "lastScore": 45150000,
       "platforms": [
         "中国政府网"
@@ -310849,8 +310849,8 @@
       "key": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "title": "国务院办公厅关于发展体育赛事激发消费活力的意见",
       "firstSeenAt": "2026-09-30 23:27",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 190,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 191,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -387482,8 +387482,8 @@
       "key": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
       "firstSeenAt": "2026-11-10 03:19",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 94,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 95,
       "lastScore": 52950000,
       "platforms": [
         "中国政府网"
@@ -466678,25 +466678,26 @@
       "key": "新人在海底捞花22万办40桌婚宴",
       "title": "新人在海底捞花2.2万办40桌婚宴",
       "firstSeenAt": "2026-12-30 12:10",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 1,
-      "lastScore": 28974529,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 2,
+      "lastScore": 459328,
       "platforms": [
         "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "多国提醒民众备些现金": {
       "key": "多国提醒民众备些现金",
       "title": "多国提醒民众备些现金",
       "firstSeenAt": "2026-12-30 12:10",
-      "lastSeenAt": "2026-12-30 12:10",
-      "seenCount": 1,
-      "lastScore": 7808592,
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 2,
+      "lastScore": 1129766,
       "platforms": [
-        "百度"
+        "百度",
+        "今日头条"
       ],
-      "lifecycle": "新增"
+      "lifecycle": "热度下降"
     },
     "华为今年销售收入预计超1万亿": {
       "key": "华为今年销售收入预计超1万亿",
@@ -467442,12 +467443,878 @@
         "今日头条"
       ],
       "lifecycle": "新增"
+    },
+    "人社部明确2027年工资发放要求": {
+      "key": "人社部明确2027年工资发放要求",
+      "title": "人社部明确2027年工资发放要求",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 9225863,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "六大商业银行集体发声": {
+      "key": "六大商业银行集体发声",
+      "title": "六大商业银行集体发声",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 7521832,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "gucci总裁我们坑了消费者": {
+      "key": "gucci总裁我们坑了消费者",
+      "title": "Gucci总裁：我们坑了消费者",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5429621,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "27年是否是买新能源最合适的一年": {
+      "key": "27年是否是买新能源最合适的一年",
+      "title": "27年是否是买新能源最合适的一年",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 4571907,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "香港金管局攻击者尝试直接入侵银行": {
+      "key": "香港金管局攻击者尝试直接入侵银行",
+      "title": "香港金管局：攻击者尝试直接入侵银行",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6287329,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "外卖十条发布拼补贴行不通了": {
+      "key": "外卖十条发布拼补贴行不通了",
+      "title": "“外卖十条”发布 拼补贴行不通了",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6183173,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "平台不得强制商家骑手承担补贴成本": {
+      "key": "平台不得强制商家骑手承担补贴成本",
+      "title": "平台不得强制商家骑手承担补贴成本",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5238792,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "外卖补贴十条为平台行为划红线": {
+      "key": "外卖补贴十条为平台行为划红线",
+      "title": "外卖补贴“十条”为平台行为划红线",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 4158817,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "羊年将至喜羊羊要出圈了吗": {
+      "key": "羊年将至喜羊羊要出圈了吗",
+      "title": "羊年将至 喜羊羊要“出圈”了吗",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3909924,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "在古巴华人讲述哈瓦那凌晨爆炸后经历": {
+      "key": "在古巴华人讲述哈瓦那凌晨爆炸后经历",
+      "title": "在古巴华人讲述哈瓦那凌晨爆炸后经历",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3796958,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "年轻人正扎堆前往阿勒泰": {
+      "key": "年轻人正扎堆前往阿勒泰",
+      "title": "年轻人正扎堆前往阿勒泰",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3225316,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "社保参保缴费的5个误区": {
+      "key": "社保参保缴费的5个误区",
+      "title": "社保参保缴费的5个误区",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 2778776,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "美团外卖淘宝闪购被罚款200万元": {
+      "key": "美团外卖淘宝闪购被罚款200万元",
+      "title": "美团外卖、淘宝闪购被罚款200万元",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 7232240,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "鄂尔多斯启动长期护理保险制度": {
+      "key": "鄂尔多斯启动长期护理保险制度",
+      "title": "鄂尔多斯启动长期护理保险制度",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 376066,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "新手宝妈的ai育儿师阿福": {
+      "key": "新手宝妈的ai育儿师阿福",
+      "title": "新手宝妈的AI育儿师阿福",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 368126,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "越来越多攻击者尝试入侵银行系统": {
+      "key": "越来越多攻击者尝试入侵银行系统",
+      "title": "越来越多攻击者尝试入侵银行系统",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 358826,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "现金或将重回主流支付手段宝座": {
+      "key": "现金或将重回主流支付手段宝座",
+      "title": "现金或将重回主流支付手段宝座",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 330603,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "湖南耒阳供水注入有害物质系谣言": {
+      "key": "湖南耒阳供水注入有害物质系谣言",
+      "title": "湖南耒阳供水注入有害物质系谣言",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 10601245,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "女子查出肺结节未复查2年后确诊肺癌": {
+      "key": "女子查出肺结节未复查2年后确诊肺癌",
+      "title": "女子查出肺结节未复查2年后确诊肺癌",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 10196156,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "中国第三个800公里地铁城市来了": {
+      "key": "中国第三个800公里地铁城市来了",
+      "title": "中国第三个800公里地铁城市来了",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 8133830,
+      "platforms": [
+        "百度",
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "2026中国经济激活大的潜能": {
+      "key": "2026中国经济激活大的潜能",
+      "title": "2026中国经济激活“大”的潜能",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 8347906,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "央视跨年晚会阵容": {
+      "key": "央视跨年晚会阵容",
+      "title": "央视跨年晚会阵容",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 7808417,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "元旦高速不免费将有3个出行高峰": {
+      "key": "元旦高速不免费将有3个出行高峰",
+      "title": "元旦高速不免费 将有3个出行高峰",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 7714334,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "2026看中国创新滚烫时刻": {
+      "key": "2026看中国创新滚烫时刻",
+      "title": "2026 看中国创新滚烫时刻",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 7618642,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "金正恩朝中关系发展目标5个最": {
+      "key": "金正恩朝中关系发展目标5个最",
+      "title": "金正恩：朝中关系发展目标“5个最”",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 7553498,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "沉寂319年的富士山或随时喷发": {
+      "key": "沉寂319年的富士山或随时喷发",
+      "title": "沉寂319年的富士山或随时喷发",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6943509,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "多国提醒民众备现金意味着什么": {
+      "key": "多国提醒民众备现金意味着什么",
+      "title": "多国提醒民众备现金意味着什么",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6834688,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "新年戏曲晚会在京举行": {
+      "key": "新年戏曲晚会在京举行",
+      "title": "新年戏曲晚会在京举行",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6565013,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "男子跨2000公里把陌生小狗带回家": {
+      "key": "男子跨2000公里把陌生小狗带回家",
+      "title": "男子跨2000公里把陌生小狗带回家",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6469976,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "梅艳芳骨灰尚未找回挚友最新发文": {
+      "key": "梅艳芳骨灰尚未找回挚友最新发文",
+      "title": "梅艳芳骨灰尚未找回 挚友最新发文",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6368972,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "优质蛋白食物第一名是什么": {
+      "key": "优质蛋白食物第一名是什么",
+      "title": "优质蛋白食物第一名是什么",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 6184281,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "跨年寒潮来袭": {
+      "key": "跨年寒潮来袭",
+      "title": "跨年寒潮来袭",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5997065,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "董子健评论区": {
+      "key": "董子健评论区",
+      "title": "董子健评论区",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5804356,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "美股开盘闪迪海力士涨超1": {
+      "key": "美股开盘闪迪海力士涨超1",
+      "title": "美股开盘：闪迪、海力士涨超1%",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5711973,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "跨年文案准备好了": {
+      "key": "跨年文案准备好了",
+      "title": "跨年文案准备好了",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5324255,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "大雾大风寒潮中央气象台三预警齐发": {
+      "key": "大雾大风寒潮中央气象台三预警齐发",
+      "title": "大雾大风寒潮！中央气象台三预警齐发",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5134169,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "女子超市用公筷试吃卤面还舔筷子": {
+      "key": "女子超市用公筷试吃卤面还舔筷子",
+      "title": "女子超市用公筷试吃卤面还舔筷子",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 5063261,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "国保古塔遭涂写愿吾儿金榜题名": {
+      "key": "国保古塔遭涂写愿吾儿金榜题名",
+      "title": "国保古塔遭涂写“愿吾儿金榜题名”",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 4739092,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "元旦假期出行哪些物品不能带上火车": {
+      "key": "元旦假期出行哪些物品不能带上火车",
+      "title": "元旦假期出行 哪些物品不能带上火车",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 4364187,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "ai热股深演智能疑遭资金暴力操盘": {
+      "key": "ai热股深演智能疑遭资金暴力操盘",
+      "title": "AI热股深演智能疑遭资金暴力操盘",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 4269486,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "anthropic毁书设限筑高墙到底想干啥": {
+      "key": "anthropic毁书设限筑高墙到底想干啥",
+      "title": "Anthropic毁书设限筑高墙 到底想干啥",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 4078678,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "ai让唐宋诗人开口唱歌": {
+      "key": "ai让唐宋诗人开口唱歌",
+      "title": "AI让唐宋诗人“开口唱歌”",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3996071,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "哈利波特影剧角色演技大pk": {
+      "key": "哈利波特影剧角色演技大pk",
+      "title": "《哈利波特》影剧角色演技大PK",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3591672,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "国台办痛斥台政客羞辱吴克群": {
+      "key": "国台办痛斥台政客羞辱吴克群",
+      "title": "国台办痛斥台政客羞辱吴克群",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3405214,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "明星集体卖惨为何公众不买账": {
+      "key": "明星集体卖惨为何公众不买账",
+      "title": "明星集体卖惨为何公众不买账",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3394005,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "空军飞行员驱逐外军机现场视频曝光": {
+      "key": "空军飞行员驱逐外军机现场视频曝光",
+      "title": "空军飞行员驱逐外军机现场视频曝光",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3308137,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "南京地铁通报车厢内物品起火": {
+      "key": "南京地铁通报车厢内物品起火",
+      "title": "南京地铁通报车厢内物品起火",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3140930,
+      "platforms": [
+        "百度"
+      ],
+      "lifecycle": "新增"
+    },
+    "英国对美动武公开说不": {
+      "key": "英国对美动武公开说不",
+      "title": "英国对美动武公开说不",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 3071023,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "ai黑客掀起抢钱风暴": {
+      "key": "ai黑客掀起抢钱风暴",
+      "title": "AI黑客掀起“抢钱风暴”",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 2275070,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "台军两架f16在美相撞损失有多大": {
+      "key": "台军两架f16在美相撞损失有多大",
+      "title": "台军两架F-16在美相撞损失有多大",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 2058568,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "新一轮油价调整1月8日24时进行": {
+      "key": "新一轮油价调整1月8日24时进行",
+      "title": "新一轮油价调整1月8日24时进行",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 1525025,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "央视跨年晚会阵容公布": {
+      "key": "央视跨年晚会阵容公布",
+      "title": "央视跨年晚会阵容公布",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 1379899,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "多人对追梦和浓眉的交易回应": {
+      "key": "多人对追梦和浓眉的交易回应",
+      "title": "多人对追梦和浓眉的交易回应",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 1248584,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "兰州监狱服刑者被打后死亡案终审落槌": {
+      "key": "兰州监狱服刑者被打后死亡案终审落槌",
+      "title": "兰州监狱服刑者被打后死亡案终审落槌",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 1022254,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "婚前隐瞒患双相情感障碍婚姻被撤销": {
+      "key": "婚前隐瞒患双相情感障碍婚姻被撤销",
+      "title": "婚前隐瞒患双相情感障碍 婚姻被撤销",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 924974,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "美团外卖淘宝闪购分别被罚200万": {
+      "key": "美团外卖淘宝闪购分别被罚200万",
+      "title": "美团外卖淘宝闪购分别被罚200万",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 561025,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "蔡磊曾痛苦到盼望昏迷": {
+      "key": "蔡磊曾痛苦到盼望昏迷",
+      "title": "蔡磊：曾痛苦到盼望昏迷",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 507636,
+      "platforms": [
+        "今日头条"
+      ],
+      "lifecycle": "新增"
+    },
+    "美顺与长生作者没等到开播": {
+      "key": "美顺与长生作者没等到开播",
+      "title": "美顺与长生作者没等到开播",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 370546,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "2027年这些新规将影响你我": {
+      "key": "2027年这些新规将影响你我",
+      "title": "2027年这些新规将影响你我",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 369083,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "科技巨头承认破坏性扫描纸质书训练ai": {
+      "key": "科技巨头承认破坏性扫描纸质书训练ai",
+      "title": "科技巨头承认破坏性扫描纸质书训练AI",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 366955,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "女子公筷吃散装区面食超市整盆销毁": {
+      "key": "女子公筷吃散装区面食超市整盆销毁",
+      "title": "女子公筷吃散装区面食超市整盆销毁",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 365571,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "董子健评论区现状": {
+      "key": "董子健评论区现状",
+      "title": "董子健评论区现状",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 363781,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "感染幽门螺旋杆菌没感觉无需治不实": {
+      "key": "感染幽门螺旋杆菌没感觉无需治不实",
+      "title": "感染幽门螺旋杆菌没感觉无需治不实",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 363547,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "爆料人还在锤孙怡": {
+      "key": "爆料人还在锤孙怡",
+      "title": "爆料人还在锤孙怡",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 363313,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "吴宜泽这是承认了吗": {
+      "key": "吴宜泽这是承认了吗",
+      "title": "吴宜泽这是承认了吗",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 361063,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "苏醒夸青稚白小纯": {
+      "key": "苏醒夸青稚白小纯",
+      "title": "苏醒夸青稚白小纯",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 360206,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "蒙淇淇为孙怡发声": {
+      "key": "蒙淇淇为孙怡发声",
+      "title": "蒙淇淇为孙怡发声",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 356187,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "许晴快58岁了": {
+      "key": "许晴快58岁了",
+      "title": "许晴快58岁了",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 353784,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "小米机器人洗衣叠衣超25分钟": {
+      "key": "小米机器人洗衣叠衣超25分钟",
+      "title": "小米机器人洗衣叠衣超25分钟",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 352182,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "金价700多专柜1000多的原因": {
+      "key": "金价700多专柜1000多的原因",
+      "title": "金价700多专柜1000多的原因",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 350971,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "前经纪人回应金晨人品": {
+      "key": "前经纪人回应金晨人品",
+      "title": "前经纪人回应金晨人品",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 349864,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
+    },
+    "三星堆时间管理中": {
+      "key": "三星堆时间管理中",
+      "title": "三星堆时间管理中",
+      "firstSeenAt": "2026-12-31 01:44",
+      "lastSeenAt": "2026-12-31 01:44",
+      "seenCount": 1,
+      "lastScore": 347661,
+      "platforms": [
+        "微博"
+      ],
+      "lifecycle": "新增"
     }
   },
-  "lastUpdatedAt": "2026-12-30 12:10",
+  "lastUpdatedAt": "2026-12-31 01:44",
   "stats": {
-    "new": 68,
-    "continued": 12,
-    "dropped": 68
+    "new": 72,
+    "continued": 8,
+    "dropped": 140
   }
 }

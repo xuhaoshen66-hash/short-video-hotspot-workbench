@@ -1,10 +1,10 @@
 window.UPDATE_META = {
-  lastUpdatedAt: "2027-01-01T00:53:52+08:00",
+  lastUpdatedAt: "2027-01-01T12:39:31+08:00",
   updateMode: "live-public-pages",
   stats: {
-  "new": 74,
-  "continued": 6,
-  "dropped": 141
+  "new": 71,
+  "continued": 9,
+  "dropped": 71
 },
-  note: "Fetched 87 hotspots from public pages. Sources: 中国政府网:5, 百度:51, 今日头条:50, 微博:51.",
+  note: "Fetched 81 hotspots from public pages. Sources: 中国政府网:5, 百度:48, 今日头条:50, 微博:51.",
 };
